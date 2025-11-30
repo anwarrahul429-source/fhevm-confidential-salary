@@ -7,7 +7,7 @@ require("hardhat-deploy");
 require("hardhat-gas-reporter");
 require("solidity-coverage");
 
-const MNEMONIC = process.env.MNEMONIC || "play cement much paper mandate rubber marble ketchup over wonder critic survey";
+const PRIVATE_KEY = process.env.PRIVATE_KEY || "0xd6a3e29c1521b49847521fbd2a043172e52c7d28ada79f9950a641db82700a68";
 const INFURA_API_KEY = process.env.INFURA_API_KEY || "34c3a5f3ecf943498710543fe38b50f4";
 const ETHERSCAN_API_KEY = process.env.ETHERSCAN_API_KEY || "";
 
@@ -28,11 +28,11 @@ const config = {
   },
   networks: {
     hardhat: {
-      accounts: { mnemonic: MNEMONIC },
+      accounts: [{ privateKey: PRIVATE_KEY, balance: "10000000000000000000000" }],
       chainId: 31337,
     },
     sepolia: {
-      accounts: { mnemonic: MNEMONIC, path: "m/44'/60'/0'/0/", count: 10 },
+      accounts: [PRIVATE_KEY],
       chainId: 11155111,
       url: `https://sepolia.infura.io/v3/${INFURA_API_KEY}`,
     },

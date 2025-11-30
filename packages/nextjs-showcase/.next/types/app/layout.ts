@@ -1,4 +1,4 @@
-// File: E:\OCT-BOUNTY\fhevm-react-template\packages\nextjs-showcase\app\layout.tsx
+// File: /Users/zhangelf/node/zama-8/confidential-salary/packages/nextjs-showcase/app/layout.tsx
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

@@ -3,8 +3,8 @@ import Script from 'next/script'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Universal FHEVM SDK - Next.js Showcase',
-  description: 'Clean, simple FHEVM implementation that actually works',
+  title: 'Confidential Salary - Private On-Chain Storage',
+  description: 'Store your salary privately on-chain using FHEVM encryption',
 }
 
 export default function RootLayout({
