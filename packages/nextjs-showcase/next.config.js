@@ -29,16 +29,22 @@ const nextConfig = {
         '@react-native-async-storage/async-storage': false,
         'pino-pretty': false,
         'porto': false,
+        '@metamask/sdk': false,
+        '@safe-global/safe-apps-sdk': false,
+        '@safe-global/safe-apps-provider': false,
         fs: false,
         net: false,
         tls: false,
       };
     }
     
-    // Handle porto module resolution issue
+    // Handle module resolution issues
     config.resolve.alias = {
       ...config.resolve.alias,
       'porto': false,
+      '@metamask/sdk': false,
+      '@safe-global/safe-apps-sdk': false,
+      '@safe-global/safe-apps-provider': false,
     };
     
     config.ignoreWarnings = [
@@ -47,13 +53,8 @@ const nextConfig = {
       { module: /pino-pretty/ },
       { module: /@wagmi\/connectors/ },
       { module: /porto/ },
+      { module: /@safe-global/ },
     ];
-    
-    // Externalize porto to prevent build errors
-    config.externals = config.externals || [];
-    if (Array.isArray(config.externals)) {
-      config.externals.push('porto');
-    }
     
     return config;
   },
