@@ -2,6 +2,9 @@
 const nextConfig = {
   transpilePackages: ['@fhevm-sdk'],
   
+  // Use empty turbopack config to silence the warning
+  turbopack: {},
+  
   // CORS headers for FHEVM WebAssembly
   async headers() {
     return [
