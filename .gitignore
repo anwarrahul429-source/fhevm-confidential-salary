@@ -1,0 +1,18 @@
+.env
+node_modules
+.DS_Store
+WINNING_FORMULA.md
+*.md.bak
+packages/*/node_modules
+packages/*/.DS_Store
+packages/*/dist
+packages/*/.env
+packages/*/.turbo
+packages/*/coverage
+tmp*
+.vscode
+
+# NPX package folders (these are published separately as npm packages)
+create-fhevm-nextjs/
+create-fhevm-react/
+create-fhevm-vue/
