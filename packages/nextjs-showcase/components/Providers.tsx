@@ -8,7 +8,7 @@ import { QueryClientProvider, QueryClient } from '@tanstack/react-query';
 
 const config = getDefaultConfig({
   appName: 'Confidential Salary',
-  projectId: 'confidential-salary-fhevm',
+  projectId: 'fhevm-confidential-salary',
   chains: [sepolia],
   ssr: false,
 });
@@ -31,4 +31,3 @@ export function Providers({ children }: { children: React.ReactNode }) {
     </WagmiProvider>
   );
 }
-
