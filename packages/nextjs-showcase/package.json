@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build --experimental-build-mode compile",
+    "build": "next build",
     "start": "next start",
     "lint": "next lint",
     "test": "cd ../hardhat && pnpm exec hardhat test ../nextjs-showcase/test/FHECounter.test.js ../nextjs-showcase/test/FHERatings.test.js ../nextjs-showcase/test/SimpleVoting.test.js",
@@ -17,7 +17,7 @@
     "@walletconnect/ethereum-provider": "^2.23.1",
     "@zama-fhe/relayer-sdk": "^0.3.0-5",
     "ethers": "^6.13.7",
-    "next": "15.3.4",
+    "next": "15.0.7",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "viem": "^2.41.2",
